@@ -31,20 +31,37 @@ void count_multiples() {
     (void)count;
 }
 
+void pick_max() {
+    int a = 17, b = 42, c = 8;
+    int m = a;
+    if (b > m) m = b;
+    if (c > m) m = c;
+    (void)m;
+}
+
+void factorial_sum() {
+    int acc = 0;
+    int fact = 1;
+    for (int i = 1; i <= 6; ++i) { fact *= i; acc += fact; }
+    (void)acc;
+}
+
 extern "C" int lunar_meadow();
-extern "C" void vivid_grove();
-extern "C" void brisk_kite();
-extern "C" void hidden_bridge();
-extern "C" void subtle_harbor();
+extern "C" void lucid_fjord();
+extern "C" void gentle_beacon();
+extern "C" void brisk_cove();
+extern "C" void hidden_maple();
 
 int main() {
     swap_values();
     sum_pair();
     min_of_two();
     count_multiples();
-    vivid_grove();
-    brisk_kite();
-    hidden_bridge();
-    subtle_harbor();
+    pick_max();
+    factorial_sum();
+    lucid_fjord();
+    gentle_beacon();
+    brisk_cove();
+    hidden_maple();
     return lunar_meadow();
 }
