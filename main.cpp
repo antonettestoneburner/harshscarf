@@ -46,11 +46,22 @@ void factorial_sum() {
     (void)acc;
 }
 
+void sum_range() {
+    int acc = 0;
+    for (int i = 10; i <= 20; ++i) acc += i;
+    (void)acc;
+}
+
+void text_length() {
+    std::string text = "cascade";
+    std::size_t n = text.size();
+    (void)n;
+}
+
 extern "C" int lunar_meadow();
-extern "C" void lucid_fjord();
-extern "C" void gentle_beacon();
-extern "C" void brisk_cove();
-extern "C" void hidden_maple();
+extern "C" void calm_prism();
+extern "C" void noble_delta();
+extern "C" void noble_bridge();
 
 int main() {
     swap_values();
@@ -59,9 +70,10 @@ int main() {
     count_multiples();
     pick_max();
     factorial_sum();
-    lucid_fjord();
-    gentle_beacon();
-    brisk_cove();
-    hidden_maple();
+    sum_range();
+    text_length();
+    calm_prism();
+    noble_delta();
+    noble_bridge();
     return lunar_meadow();
 }
